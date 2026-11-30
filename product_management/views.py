@@ -62,7 +62,7 @@ class ProductListCreateView(APIView):
 
 class ProductRetrieveUpdateDeleteView(APIView):
 
-    authentication=[authentication.TokenAuthentication]
+    authentication_classes=[authentication.TokenAuthentication]
 
     permission_classes=[Isowner]
 
